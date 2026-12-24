@@ -1,0 +1,26 @@
+[
+    {
+        "titre": "Patek Philippe",
+        "description": "Montre de luxe et pièce horlogère de collection.",
+        "categorie": "Montre de luxe",
+        "image": "",
+        "valeur": "85 000 $",
+        "statut": "Authentifié"
+    },
+    {
+        "titre": "Rolex Submariner",
+        "description": "Montre de collection au design emblématique.",
+        "categorie": "Montre",
+        "image": "",
+        "valeur": "12 500 €",
+        "statut": "Authentifié"
+    },
+    {
+        "titre": "Sculpture ancienne",
+        "description": "Pièce artistique ancienne.",
+        "categorie": "Sculpture",
+        "image": "",
+        "valeur": "8 000 €",
+        "statut": "En vérification"
+    }
+]
