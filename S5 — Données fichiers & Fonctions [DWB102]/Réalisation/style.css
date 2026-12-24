@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.header {
+    background: #171717;
+    padding: 20px 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.header h1 {
+    color: #d4af37;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+.hero {
+    background: #252525;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.subtitle {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #171717;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.section {
+    padding: 65px 0;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.collection-count {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.collection-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.collection-card {
+    width: calc(33.333% - 17px);
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.collection-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.collection-content {
+    padding: 20px;
+}
+
+.category {
+    color: #a78620;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.collection-content h3 {
+    margin: 10px 0;
+}
+
+.collection-content p {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.value {
+    font-weight: bold;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.authenticated {
+    background: #d8f5df;
+    color: #187b35;
+}
+
+.verification {
+    background: #fff0c2;
+    color: #8a6200;
+}
+
+.empty-message {
+    text-align: center;
+    width: 100%;
+}
+
+.about {
+    background: white;
+    text-align: center;
+}
+
+.footer {
+    background: #171717;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+    }
+
+    .collection-card {
+        width: calc(50% - 13px);
+    }
+
+    .hero h2 {
+        font-size: 29px;
+    }
+}
+
+@media (max-width: 500px) {
+    .collection-card {
+        width: 100%;
+    }
+}
+.hero{
+    background-image: url("Gemini_Generated_Image.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
