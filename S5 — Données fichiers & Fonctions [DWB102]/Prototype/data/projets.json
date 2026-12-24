@@ -1,0 +1,23 @@
+[
+    {
+        "titre": "ArtVault",
+        "description": "Plateforme de gestion des œuvres d'art.",
+        "technologies": "HTML, CSS",
+        "categorie": "Développement Web",
+        "statut": "Terminé"
+    },
+    {
+        "titre": "Mon Portfolio",
+        "description": "Mon portfolio personnel de développeur web.",
+        "technologies": "HTML, CSS, PHP",
+        "categorie": "Portfolio",
+        "statut": "En cours"
+    },
+    {
+        "titre": "Jeu du nombre secret",
+        "description": "Un jeu pour deviner un nombre secret.",
+        "technologies": "HTML, CSS, JavaScript",
+        "categorie": "JavaScript",
+        "statut": "Terminé"
+    }
+]
